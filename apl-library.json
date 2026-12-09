@@ -1,20 +1,20 @@
 {
-  "name": "requirements_detector",
-  "package": "requirements-detector",
-  "version": "1.0.0",
-  "title": "مكتبة requirements_detector — مكتبة requirements_detector للغة APL للغة APL",
-  "description": "مكتبة requirements_detector للغة APL. كلمات عربية للغة APL تلف حزمة requirements_detector.",
-  "entry": "requirements_detector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "requirements-detector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "requirements_detector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-requirements_detector"
+ "name": "requirements_detector",
+ "package": "requirements-detector",
+ "version": "1.0.0",
+ "title": "مكتبة requirements_detector للغة APL",
+ "description": "مكتبة requirements_detector للغة APL. كلمات عربية للغة APL تلف حزمة requirements_detector.",
+ "entry": "requirements_detector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "requirements-detector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "requirements_detector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-requirements_detector"
 }
